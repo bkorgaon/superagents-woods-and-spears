@@ -228,6 +228,3 @@ agent-spears-and-woods/
 ```
 
 ---
-
-Built by a CPO who got tired of context-switching between strategy and shipping.
-Shared because every executive deserves an AI team that actually works.
